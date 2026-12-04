@@ -1,10 +1,12 @@
 {
   "domain": "toon_smartmeter",
   "name": "Toon Smart Meter",
+  "categories": ["energy.meters_monitoring"],
   "codeowners": [
     "@cyberjunky"
   ],
   "config_flow": true,
+  "connectivity": ["network"],
   "dependencies": [],
   "documentation": "https://github.com/cyberjunky/home-assistant-toon_smartmeter",
   "integration_type": "device",
